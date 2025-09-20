@@ -104,7 +104,9 @@ SIMPLE_JWT = {
     "REFRESH_TOKEN_LIFETIME": timedelta(days=7),
 }
 
-CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOWED_ORIGINS = [
+    "https://humaein-scrubbing.netlify.app",
+]
 CORS_ALLOW_HEADERS = [
     "authorization",
     "content-type",
